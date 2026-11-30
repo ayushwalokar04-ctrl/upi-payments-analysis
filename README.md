@@ -122,5 +122,5 @@ findings.md
 
 ## Author
 
-Ayush Walokar, Electronics and Telecommunication engineering graduate
+Ayush Walokar
 [Email](mailto:ayushwalokar04@gmail.com)
