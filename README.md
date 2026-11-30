@@ -75,4 +75,4 @@ National totals only, so there is no split by state, app or bank. Daily totals c
 ## Author
 
 Ayush, Electronics and Telecommunication engineering graduate.
-[LinkedIn](your-link-here) · [Email](mailto:your-email-here)
+[Email](mailto:ayushwalokar04@gmail.com)
